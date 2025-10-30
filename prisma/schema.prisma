@@ -1,0 +1,131 @@
+ 
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+ 
+
+
+model Topic {
+  id          String     @id @default(uuid())
+  title       String
+  description String
+  technology  String[]   // Postgres array type
+  status      TopicStatus
+  createdAt   DateTime   @default(now())
+}
+
+enum TopicStatus {
+  draft
+  published
+  archived
+}
+
+model MeiliSync {
+  id        Int      @id @default(autoincrement())
+  topicId   String
+  action    String   // 'create'|'update'|'delete'
+  payload   Json
+  tries     Int      @default(0)
+  lastError String?
+  processed Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+
+ 
+
+ 
+
+
+ 
+
+
+// shopify schema
+// // ---------- ENUMS ----------
+// enum Role {
+//   USER
+//   ADMIN
+// }
+
+// enum TopicStatus {
+//   draft
+//   published
+//   archived
+// }
+
+// enum PaymentStatus {
+//   PENDING
+//   PAID
+//   FAILED
+// }
+
+// // ---------- MODELS ----------
+
+// model User {
+//   id         String     @id @default(uuid())
+//   name       String?
+//   email      String     @unique
+//   role       Role       @default(USER)
+//   orders     Order[]
+//   courses    Course[]   @relation("CourseCreatedBy")
+//   projects   Project[]  @relation("ProjectCreatedBy")
+//   createdAt  DateTime   @default(now())
+// }
+
+// // Each course belongs to an admin (createdBy)
+// model Course {
+//   id             String     @id @default(uuid())
+//   name           String     @unique
+//   description    String?
+//   createdById    String
+//   createdBy      User       @relation("CourseCreatedBy", fields: [createdById], references: [id])
+//   projects       Project[]
+//   createdAt      DateTime   @default(now())
+// }
+
+// // Each project is part of a course and created by an admin
+// model Project {
+//   id              String        @id @default(uuid())
+//   title           String
+//   description     String
+//   content         String?
+//   price           Float
+//   imageUrl        String?
+//   demoVideoUrl    String?
+//   technology      String[]      @default([])
+//   status          TopicStatus   @default(published)
+//   createdAt       DateTime      @default(now())
+
+//   // Relations
+//   courseId        String
+//   course          Course        @relation(fields: [courseId], references: [id])
+//   createdById     String
+//   createdBy       User          @relation("ProjectCreatedBy", fields: [createdById], references: [id])
+//   orders          Order[]
+
+//   // Shopify Integration
+//   shopifyProductId String?      @unique
+// }
+
+// // Orders are created when a project is bought via Shopify
+// model Order {
+//   id              String         @id @default(uuid())
+//   userId          String
+//   projectId       String
+//   status          PaymentStatus  @default(PENDING)
+//   shopifyOrderId  String?        @unique
+//   createdAt       DateTime       @default(now())
+
+//   // Relations
+//   user            User           @relation(fields: [userId], references: [id])
+//   project         Project        @relation(fields: [projectId], references: [id])
+// }
+
+
+

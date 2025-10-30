@@ -1,0 +1,617 @@
+{ 
+    "category":{
+      "BE": [
+        {
+          "title": "Computer Science",
+          "icon": "💻",
+          "color": "bg-green-500",
+          "courses": [
+            "Data Structures & Algorithms",
+            "Software Engineering",
+            "Database Management Systems",
+            "Operating Systems",
+            "Computer Networks",
+            "Artificial Intelligence",
+            "Machine Learning"
+          ]
+        },
+        {
+          "title": "Electronics and Communication",
+          "icon": "📡",
+          "color": "bg-orange-500",
+          "courses": [
+            "Analog Electronics",
+            "Digital Electronics",
+            "Communication Systems",
+            "Signal Processing",
+            "Microprocessors",
+            "VLSI Design",
+            "Embedded Systems"
+          ]
+        },
+        {
+          "title": "Mechanical",
+          "icon": "⚙️",
+          "color": "bg-blue-500",
+          "courses": [
+            "Thermodynamics",
+            "Fluid Mechanics",
+            "Machine Design",
+            "Manufacturing Processes",
+            "Heat Transfer",
+            "Control Systems",
+            "Automobile Engineering",
+            "Robotics"
+          ]
+        },
+        {
+          "title": "Electrical and Electronics",
+          "icon": "⚡",
+          "color": "bg-purple-500",
+          "courses": [
+            "Power Systems",
+            "Electrical Machines",
+            "Power Electronics",
+            "Control Systems",
+            "Renewable Energy",
+            "Circuit Analysis",
+            "High Voltage Engineering",
+            "Smart Grid"
+          ]
+        },
+        {
+          "title": "Information Technology",
+          "icon": "🖥️",
+          "color": "bg-indigo-500",
+          "courses": [
+            "Web Development",
+            "Mobile App Development",
+            "Cloud Computing",
+            "Cybersecurity",
+            "DevOps",
+            "Big Data Analytics",
+            "IoT",
+            "Blockchain Technology"
+          ]
+        }
+      ],
+      "ME": [
+        {
+          "title": "Thermal",
+          "icon": "🔥",
+          "color": "bg-red-500",
+          "courses": [
+            "Solar Water Heater Design",
+            "Heat Exchanger Optimization",
+            "Thermal Energy Storage System",
+            "Geothermal Heating System",
+            "Steam Turbine Performance Analysis",
+            "Refrigeration System Design"
+          ]
+        },
+        {
+          "title": "Design",
+          "icon": "📐",
+          "color": "bg-blue-600",
+          "courses": [
+            "Automated Assembly Line Design",
+            "Prosthetic Limb Development",
+            "Wind Turbine Blade Design",
+            "Automotive Suspension System",
+            "Mechanical Gripper Design",
+            "Conveyor Belt System Design"
+          ]
+        },
+        {
+          "title": "Mechatronics",
+          "icon": "🤖",
+          "color": "bg-purple-600",
+          "courses": [
+            "Automated Guided Vehicle (AGV)",
+            "Pick and Place Robot",
+            "CNC Machine Control System",
+            "Smart Home Automation",
+            "Robotic Arm Control",
+            "Autonomous Drone Navigation"
+          ]
+        },
+        {
+          "title": "Automobile",
+          "icon": "🚗",
+          "color": "bg-green-600",
+          "courses": [
+            "Electric Vehicle Design",
+            "Hybrid Powertrain System",
+            "Advanced Driver Assistance System",
+            "Vehicle Dynamics Analysis",
+            "Fuel Injection System Optimization",
+            "Brake System Performance"
+          ]
+        },
+        {
+          "title": "Robotics and Automation",
+          "icon": "🦾",
+          "color": "bg-orange-600",
+          "courses": [
+            "Industrial Robot Programming",
+            "Warehouse Automation System",
+            "Agricultural Robot Design",
+            "Medical Rehabilitation Robot",
+            "Swarm Robotics Implementation",
+            "Robot Path Planning Algorithm"
+          ]
+        }
+      ],
+      "MCA": [
+        {
+          "title": "Data Science",
+          "icon": "📊",
+          "color": "bg-blue-500",
+          "courses": [
+            "Customer Behavior Analysis",
+            "Sales Forecasting System",
+            "Healthcare Data Analytics",
+            "Social Media Sentiment Analysis",
+            "Financial Market Prediction",
+            "Sports Performance Analytics"
+          ]
+        },
+        {
+          "title": "Cyber Security",
+          "icon": "🔒",
+          "color": "bg-red-500",
+          "courses": [
+            "Network Intrusion Detection System",
+            "Malware Analysis and Detection",
+            "Blockchain Security Implementation",
+            "Web Application Penetration Testing",
+            "Digital Forensics Investigation",
+            "Cryptographic Protocol Design"
+          ]
+        },
+        {
+          "title": "Cloud Computing",
+          "icon": "☁️",
+          "color": "bg-cyan-500",
+          "courses": [
+            "Multi-Cloud Architecture Design",
+            "Serverless Application Development",
+            "Cloud Migration Strategy",
+            "Container Orchestration System",
+            "Cloud Cost Optimization Tool",
+            "Disaster Recovery Solution"
+          ]
+        },
+        {
+          "title": "Software Engineering",
+          "icon": "⚙️",
+          "color": "bg-green-500",
+          "courses": [
+            "Agile Project Management Tool",
+            "Code Quality Assessment System",
+            "Automated Testing Framework",
+            "Version Control Workflow",
+            "Requirements Management System",
+            "Bug Tracking and Resolution"
+          ]
+        },
+        {
+          "title": "Artificial Intelligence",
+          "icon": "🧠",
+          "color": "bg-purple-500",
+          "courses": [
+            "Chatbot Development Platform",
+            "Computer Vision Object Detection",
+            "Natural Language Processing Engine",
+            "Expert System for Diagnosis",
+            "Game Playing AI Agent",
+            "Voice Recognition System"
+          ]
+        }
+      ],
+      "BCA": [
+        {
+          "title": "Database Management",
+          "icon": "🗃️",
+          "color": "bg-green-500",
+          "courses": [
+            "Hospital Management System",
+            "Library Management System",
+            "Student Information System",
+            "Inventory Management Database",
+            "Employee Payroll System",
+            "Banking Database System"
+          ]
+        },
+        {
+          "title": "Data Structures and Algorithms",
+          "icon": "🔢",
+          "color": "bg-blue-500",
+          "courses": [
+            "Shortest Path Finder Algorithm",
+            "Binary Search Tree Implementation",
+            "Graph Traversal Algorithms",
+            "Sorting Algorithm Comparison",
+            "Hash Table Implementation",
+            "Dynamic Programming Solutions"
+          ]
+        },
+        {
+          "title": "Blockchain Technology",
+          "icon": "⛓️",
+          "color": "bg-orange-500",
+          "courses": [
+            "Cryptocurrency Wallet System",
+            "Smart Contract Development",
+            "Supply Chain Tracking System",
+            "Digital Identity Verification",
+            "Decentralized Voting System",
+            "NFT Marketplace Platform"
+          ]
+        },
+        {
+          "title": "Networking",
+          "icon": "🌐",
+          "color": "bg-purple-500",
+          "courses": [
+            "Network Traffic Analyzer",
+            "VPN Implementation System",
+            "Network Security Scanner",
+            "Bandwidth Monitoring Tool",
+            "Network Topology Mapper",
+            "Firewall Configuration Tool"
+          ]
+        },
+        {
+          "title": "Web Development",
+          "icon": "💻",
+          "color": "bg-indigo-500",
+          "courses": [
+            "E-commerce Shopping Platform",
+            "Social Media Dashboard",
+            "Online Learning Management System",
+            "Content Management System",
+            "Real-time Chat Application",
+            "Portfolio Website Builder"
+          ]
+        }
+      ],
+      "MBA": [
+        {
+          "title": "Marketing Management",
+          "icon": "📈",
+          "color": "bg-pink-500",
+          "courses": [
+            "Brand Positioning Strategy Analysis",
+            "Digital Marketing Campaign ROI",
+            "Customer Segmentation Study",
+            "Product Launch Strategy Plan",
+            "Social Media Marketing Analytics",
+            "Market Research and Analysis"
+          ]
+        },
+        {
+          "title": "Human Resource",
+          "icon": "👥",
+          "color": "bg-blue-500",
+          "courses": [
+            "Employee Performance Management System",
+            "Talent Acquisition Strategy",
+            "Training and Development Program",
+            "Compensation and Benefits Analysis",
+            "Employee Engagement Survey",
+            "HR Analytics Dashboard"
+          ]
+        },
+        {
+          "title": "Operations and Supply Chain",
+          "icon": "🚛",
+          "color": "bg-green-500",
+          "courses": [
+            "Supply Chain Optimization Model",
+            "Inventory Management System",
+            "Quality Control Framework",
+            "Lean Manufacturing Implementation",
+            "Vendor Management System",
+            "Production Planning Model"
+          ]
+        },
+        {
+          "title": "Financial Accounting",
+          "icon": "💰",
+          "color": "bg-yellow-500",
+          "courses": [
+            "Financial Statement Analysis",
+            "Budget Planning and Control",
+            "Cost Accounting System",
+            "Investment Portfolio Analysis",
+            "Cash Flow Management Model",
+            "Financial Risk Assessment"
+          ]
+        }
+      ],
+      "BBA": [
+        {
+          "title": "IT/E-commerce",
+          "icon": "🛒",
+          "color": "bg-blue-500",
+          "courses": [
+            "E-commerce Platform Development",
+            "Online Payment Gateway Integration",
+            "Digital Marketing Analytics Tool",
+            "Customer Relationship Management System",
+            "Inventory Management for E-commerce",
+            "Mobile Commerce Application"
+          ]
+        },
+        {
+          "title": "Entrepreneurship",
+          "icon": "🚀",
+          "color": "bg-orange-500",
+          "courses": [
+            "Business Plan Development Framework",
+            "Startup Funding Strategy Analysis",
+            "Market Entry Strategy for Startups",
+            "Innovation Management System",
+            "Social Entrepreneurship Model",
+            "Lean Startup Methodology"
+          ]
+        },
+        {
+          "title": "Business Analytics",
+          "icon": "📈",
+          "color": "bg-green-500",
+          "courses": [
+            "Sales Performance Dashboard",
+            "Customer Analytics Platform",
+            "Financial Performance Analysis",
+            "Market Trend Analysis Tool",
+            "Operational Efficiency Metrics",
+            "Predictive Business Modeling"
+          ]
+        }
+      ],
+      "IEEE": [
+        {
+          "title": "Computer Science & IT",
+          "icon": "🖥️",
+          "color": "bg-blue-500",
+          "courses": [
+            "Blockchain-based Secure Voting System",
+            "AI-Powered Cybersecurity Threat Detection",
+            "Quantum Computing Algorithms Implementation",
+            "Edge Computing for IoT Devices",
+            "Federated Learning for Privacy Preservation",
+            "5G Network Slicing Optimization"
+          ]
+        },
+        {
+          "title": "Electronics & Electrical",
+          "icon": "⚡",
+          "color": "bg-yellow-500",
+          "courses": [
+            "Smart Grid Energy Management System",
+            "Wireless Power Transfer Optimization",
+            "IoT-based Home Energy Monitoring",
+            "Electric Vehicle Charging Infrastructure",
+            "Power Quality Improvement System",
+            "Renewable Energy Integration System"
+          ]
+        },
+        {
+          "title": "Communication Engineering",
+          "icon": "📡",
+          "color": "bg-green-500",
+          "courses": [
+            "6G Wireless Communication Framework",
+            "MIMO-OFDM System Implementation",
+            "Satellite Communication Optimization",
+            "Underwater Wireless Sensor Networks",
+            "Cognitive Radio Spectrum Sensing",
+            "Li-Fi Based Communication System"
+          ]
+        }
+      ]
+    },
+   
+     "course" :  [
+  {
+    "courseName" :"Analog Electronics",
+    "projects" : [ 
+          {
+      "title": "Audio Amplifier Circuit",
+      "description": "High-fidelity Class AB amplifier with thermal protection",
+      "content":"The circuit of the audio amplifier consists of a transistor a device to apply the input signals and a speaker at the output. The transistors are connected based on the necessity. The important factors that need to be considered while designing a audio amplifier is gain,noise, frequency response and distortion.2 The gain of the amplifier is the ratio of output voltage to input voltage. The noise is the unwanted signal that is added to the original signal. The frequency response is the range of frequencies that the amplifier can amplify. The distortion is the change in the shape of the original signal. The audio amplifier can be designed using different types of transistors such as bipolar junction transistor (BJT), field effect transistor (FET) and operational amplifier (op-amp). The audio amplifier can be designed using different types of configurations such as common emitter, common collector and common base. The audio amplifier can be designed using different types of feedback such as voltage feedback, current feedback and mixed feedback. The audio amplifier can be designed using different types of power supply such as single supply, dual supply and battery supply.",
+      "price": "$89",
+      "imageUrl" :"audio-amplifier.jpg",
+      "features": ["PCB Design", "Component List", "Assembly Guide", "Testing Procedures"]
+    },
+    {
+      "title": "Power Supply Module",
+      "description": "Adjustable DC power supply with current limiting",
+      "content":"The circuit of the audio amplifier consists of a transistor a device to apply the input signals and a speaker at the output. The transistors are connected based on the necessity. The important factors that need to be considered while designing a audio amplifier is gain,noise, frequency response and distortion.2 The gain of the amplifier is the ratio of output voltage to input voltage. The noise is the unwanted signal that is added to the original signal. The frequency response is the range of frequencies that the amplifier can amplify. The distortion is the change in the shape of the original signal. The audio amplifier can be designed using different types of transistors such as bipolar junction transistor (BJT), field effect transistor (FET) and operational amplifier (op-amp). The audio amplifier can be designed using different types of configurations such as common emitter, common collector and common base. The audio amplifier can be designed using different types of feedback such as voltage feedback, current feedback and mixed feedback. The audio amplifier can be designed using different types of power supply such as single supply, dual supply and battery supply.",
+       "price": "$75",
+      "imageUrl":"power-supply.jpg",
+      "features": ["Schematic Diagrams", "Simulation Files", "Safety Guidelines", "Troubleshooting"]
+    },
+    {
+      "title": "Signal Generator",
+      "description": "Multi-waveform generator with frequency control",
+       "imageUrl":"signal-generator.jpg",
+       "price": "$95",
+      "features": ["Complete Documentation", "Calibration Guide", "Case Design", "Software Tools"],
+      "content":"The circuit of the audio amplifier consists of a transistor a device to apply the input signals and a speaker at the output. The transistors are connected based on the necessity. The important factors that need to be considered while designing a audio amplifier is gain,noise, frequency response and distortion.2 The gain of the amplifier is the ratio of output voltage to input voltage. The noise is the unwanted signal that is added to the original signal. The frequency response is the range of frequencies that the amplifier can amplify. The distortion is the change in the shape of the original signal. The audio amplifier can be designed using different types of transistors such as bipolar junction transistor (BJT), field effect transistor (FET) and operational amplifier (op-amp). The audio amplifier can be designed using different types of configurations such as common emitter, common collector and common base. The audio amplifier can be designed using different types of feedback such as voltage feedback, current feedback and mixed feedback. The audio amplifier can be designed using different types of power supply such as single supply, dual supply and battery supply."
+    },
+    {
+      "title": "Filter Design Kit",
+      "description": "Active and passive filter implementations",
+      "price": "$65",
+      "imageUrl":"filter-design.jpg",
+      "features": ["Design Calculator", "Multiple Topologies", "Analysis Software", "Performance Charts"],
+      "content":"The circuit of the audio amplifier consists of a transistor a device to apply the input signals and a speaker at the output. The transistors are connected based on the necessity. The important factors that need to be considered while designing a audio amplifier is gain,noise, frequency response and distortion.2 The gain of the amplifier is the ratio of output voltage to input voltage. The noise is the unwanted signal that is added to the original signal. The frequency response is the range of frequencies that the amplifier can amplify. The distortion is the change in the shape of the original signal. The audio amplifier can be designed using different types of transistors such as bipolar junction transistor (BJT), field effect transistor (FET) and operational amplifier (op-amp). The audio amplifier can be designed using different types of configurations such as common emitter, common collector and common base. The audio amplifier can be designed using different types of feedback such as voltage feedback, current feedback and mixed feedback. The audio amplifier can be designed using different types of power supply such as single supply, dual supply and battery supply."
+    }
+      
+    ]
+  },
+  {
+    "courseName" :"Digital Electronics",
+    "projects" : [
+      {
+      "title": "Digital Clock Circuit",
+      "description": "Real-time clock with alarm and temperature display",
+      "price": "$85",
+      "content":"The circuit of the audio amplifier consists of a transistor a device to apply the input signals and a speaker at the output. The transistors are connected based on the necessity. The important factors that need to be considered while designing a audio amplifier is gain,noise, frequency response and distortion.2 The gain of the amplifier is the ratio of output voltage to input voltage. The noise is the unwanted signal that is added to the original signal. The frequency response is the range of frequencies that the amplifier can amplify. The distortion is the change in the shape of the original signal. The audio amplifier can be designed using different types of transistors such as bipolar junction transistor (BJT), field effect transistor (FET) and operational amplifier (op-amp). The audio amplifier can be designed using different types of configurations such as common emitter, common collector and common base. The audio amplifier can be designed using different types of feedback such as voltage feedback, current feedback and mixed feedback. The audio amplifier can be designed using different types of power supply such as single supply, dual supply and battery supply.",
+      "imageUrl":"electronic_digital_clock_circuit.png",
+      "features": ["Schematic Diagrams", "PCB Layouts", "Firmware Code", "Assembly Instructions"]
+    },{
+      "title": "Binary Counter Module",   
+      "description": "4-bit binary counter with reset and enable functions",
+      "price": "$60",
+      "content":"The circuit of the audio amplifier consists of a transistor a device to apply the input signals and a speaker at the output. The transistors are connected based on the necessity. The important factors that need to be considered while designing a audio amplifier is gain,noise, frequency response and distortion.2 The gain of the amplifier is the ratio of output voltage to input voltage. The noise is the unwanted signal that is added to the original signal. The frequency response is the range of frequencies that the amplifier can amplify. The distortion is the change in the shape of the original signal. The audio amplifier can be designed using different types of transistors such as bipolar junction transistor (BJT), field effect transistor (FET) and operational amplifier (op-amp). The audio amplifier can be designed using different types of configurations such as common emitter, common collector and common base. The audio amplifier can be designed using different types of feedback such as voltage feedback, current feedback and mixed feedback. The audio amplifier can be designed using different types of power supply such as single supply, dual supply and battery supply.",
+      "imageUrl":"4-bit-binary-circuit.jpg",
+      "features": ["Circuit Schematics", "Simulation Files", "Component List", "Testing Procedures"]
+    }
+  ]},
+  { "courseName" :"Communication Systems",
+    "projects" :[
+      {
+      "title": "FM Transmitter Circuit",
+      "description": "Low-power FM transmitter with audio input",
+      "price": "$90",
+      "imageUrl":"Transmitter-and-Receiver-Circuit-scaled.webp",
+      "features": ["Circuit Schematics", "Simulation Files", "Component List", "Testing Procedures"]
+       },
+       {
+      "title": "AM Receiver Module",
+      "description": "Simple AM radio receiver with audio output",
+      "price": "$70",
+      "imageUrl":"signal-generator.jpg",
+      "features": ["Schematic Diagrams", "PCB Layouts", "Assembly Guide", "Troubleshooting Tips"]
+       },
+       {
+      "title": "Antenna Design Kit",  
+      "description": "Design and build various types of antennas",
+      "price": "$80",
+      "imageUrl":"Antenna-Design-Kit2.png",
+      "features": ["Design Formulas", "Construction Guides", "Performance Analysis", "Simulation Tools"]
+       }
+    ]
+  },
+  {
+    "courseName" :"Microprocessors",
+    "projects" :[
+      {
+      "title": "Microcontroller Development Board",
+      "description": "Custom board with multiple I/O options for embedded projects",
+      "price": "$120",
+      "imageUrl":"Arduino---Temperature-Sensor-circuit-20.png",
+      "features": ["PCB Design Files", "Component List", "Firmware Examples", "Assembly Instructions"]
+  },
+  {    "title": "Embedded Temperature Sensor",
+      "description": "Microcontroller-based temperature monitoring system",
+      "price": "$95",
+      "imageUrl":"4-bit-binary-circuit.jpg",
+      "features": ["Circuit Schematics", "Code Samples", "Calibration Guide", "Testing Procedures"]},
+      {    "title": "LCD Interface Module",
+      "description": "Interfacing LCD displays with microcontrollers",
+      "price": "$80",
+      "imageUrl":"LCD-Interface-Module.jpg",
+      "features": ["Schematic Diagrams", "Code Libraries", "Wiring Guides", "Troubleshooting Tips"]},
+      {    "title": "Motor Control Circuit",
+      "description": "H-bridge motor driver for DC motors",
+      "price": "$85",
+      "imageUrl":"H-Bridge-Motor-Driver-Circuit-using-L293D.jpg",
+      "features": ["Circuit Schematics", "PCB Layouts", "Control Code", "Assembly Guide"]}
+]
+},
+{
+    "courseName" :"Embedded Systems",
+    "projects" :[
+      {
+      "title": "IoT Weather Station",
+      "description": "Internet-connected weather monitoring system",
+      "price": "$130",
+      "imageUrl":"Hardware-Setup-Weather-Monitoring-System-using-Arduino.jpg",
+      "features": ["Schematic Diagrams", "PCB Layouts", "Firmware Code", "Cloud Integration Guide"]
+  },
+  {    "title": "Home Automation System",
+      "description": "Control home appliances via smartphone",
+      "price": "$150",
+      "imageUrl":"media-1242713-haf1x.webp",
+      "features": ["Circuit Schematics", "Mobile App Code", "Microcontroller Code", "Assembly Instructions"]},
+      {    "title": "Smart Irrigation Controller",
+      "description": "Automated plant watering system based on soil moisture",
+      "price": "$110",
+      "imageUrl":"Smart-Irrigation-Controller2.jpg",
+      "features": ["Schematic Diagrams", "PCB Layouts", "Firmware Code", "Sensor Integration Guide"]}
+      ]
+},
+{
+    "courseName" :"VLSI Design",
+    "projects" :[
+      {
+      "title": "Basic ALU Design",
+      "description": "4-bit Arithmetic Logic Unit using CMOS technology",
+      "price": "$140",
+      "features": ["HDL Code", "Simulation Files", "Testbenches", "Synthesis Guide"]
+      },
+    {
+      "title": "Memory Cell Array",
+      "description": "Design and simulation of SRAM and DRAM cells",
+      "price": "$160",
+      "features": ["Circuit Schematics", "HDL Code", "Simulation Files", "Performance Analysis"]
+    },
+    {
+      "title": "FPGA Development Board",
+      "description": "Custom FPGA board for prototyping digital designs",
+      "price": "$200",
+      "features": ["PCB Design Files", "Component List", "Example projects", "Assembly Instructions"]
+    },
+    {  "title": "Clock Divider Circuit",
+      "description": "Programmable clock divider using flip-flops",
+      "price": "$90",
+      "features": ["HDL Code", "Schematic Diagrams", "Simulation Files", "Testing Procedures"]
+    },
+    {
+      "title": "Digital Multiplier Design",
+      "description": "4-bit binary multiplier using combinational logic",
+      "price": "$130",
+      "features": ["HDL Code", "Simulation Files", "Testbenches", "Synthesis Guide"]
+    }
+  ]
+},
+{
+  "courseName" :"Signal Processing",
+  "projects" :[{
+      "title": "Audio Equalizer Circuit",
+      "description": "5-band graphic equalizer for audio signal processing",
+      "price": "$100",
+      "imageUrl":"Transistor-Equalizer-Circuit.png",
+      "features": ["Schematic Diagrams", "PCB Layouts", "Assembly Guide", "Testing Procedures"]
+  },
+  {
+      "title": "Digital Filter Design", 
+      "description": "FIR and IIR filter implementations using DSP techniques",
+      "price": "$120",
+      "imageUrl":"Digital-Filter-Design2.jpg",
+      "features": ["Filter Design Software", "Simulation Files", "Implementation Guide", "Performance Analysis"]
+  },
+  {
+      "title": "FFT Analyzer Module",
+      "description": "Real-time Fast Fourier Transform analyzer for audio signals",
+      "price": "$140",
+      "imageUrl":"FFT-Analyzer-Module.jpg",
+      "features": ["Circuit Schematics", "Microcontroller Code", "Display Interface", "Testing Procedures"]
+  },
+  {      "title": "Noise Reduction Circuit",
+      "description": "Active noise cancellation using adaptive filtering",
+      "price": "$110",
+      "features": ["Schematic Diagrams", "PCB Layouts", "Assembly Guide", "Performance Analysis"]
+  }
+]
+}
+  
+ ]
+}
+
+  
